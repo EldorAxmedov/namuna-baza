@@ -1,0 +1,10 @@
+# Vaqtinchalik fayllar
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# SQLite jurnal fayllari (baza fayli emas!)
+*.db-journal
+*.db-wal
+*.db-shm
