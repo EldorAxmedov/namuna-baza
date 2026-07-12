@@ -34,11 +34,13 @@ ma'lumot ishonchliligi va nashr (GitHub) uchun huquqiy tozalik.
 | Jadval | Ustun | Manba |
 |---|---|---|
 | kitob | harf | Faktik (izohli lug'at jildlari) |
-| lemma | soz, homonym_index | Faktik (real bosh so'zlar) |
-| lemma | turkum | Mualliflar annotatsiyasi (grounded: UzbekPOS/UD) |
+| lemma | soz, homonym_index | Faktik (real bosh so'zlar — backup'da tasdiqlangan) |
+| lemma | turkum (ot/sifat/son/olmosh) | Mualliflar annotatsiyasi (shubhasiz so'zlar; grounded: UzbekPOS/UD) |
+| lemma | turkum (fe'l) | Real bosh so'zlardan `-moq` derivatsion qo'shimchali (morfologik jihatdan aniq fe'l) avtomat ajratilgan |
 | lemma | bogin_soni | Avtomatik hisob (unli tovushlar soni) |
-| matn | matn | Mualliflar ijodi (original) |
-| token | shakl, lemma_id, matn_id | Mualliflar (original gaplardan) |
+| matn | matn (original) | Mualliflar ijodi (8 sodda gap) |
+| matn | matn (real) | **UD_Uzbek-UT** dan 24 real gap (quyida atributsiya) |
+| token | shakl, lemma_id, matn_id | Mualliflar (original) + UD (POS import qilinmagan, faqat grounded lemmaga bog'langan) |
 | katta_korpus | shakl | Real so'zlar; hajm/chastota sintetik (Zipf, seed=42) |
 | talaba, fan, baho | barchasi | **Mualliflar to'qigan ILLYUSTRATIV** biznes sxemasi (1–2-bob ER misoli) — real shaxs EMAS, PII yo'q |
 | manba | — | Provenance metama'lumoti |
@@ -48,6 +50,18 @@ misoli (M:N bog'lanish, `baho` — bog'lanish atributi) real, ishga tushiriladig
 bo'lishi uchun qo'shildi. Ma'lumot butunlay **to'qima/illyustrativ**: ismlar,
 shaharlar, baholar hech bir real shaxsga tegishli emas va hech qanday shaxsiy
 ma'lumot (PII) o'z ichiga olmaydi. Faqat SQL SELECT/JOIN/agregat demolari uchun.
+
+**UD_Uzbek-UT atributsiyasi (CC BY-SA 4.0).** `matn` jadvalidagi 24 real gap
+Universal Dependencies loyihasining o'zbek treebankidan olingan:
+
+- Manba: **UD_Uzbek-UT** — https://github.com/UniversalDependencies/UD_Uzbek-UT
+- Litsenziya: **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)** —
+  ushbu bazaning litsenziyasi bilan mos.
+- Iqtibos: UD_Uzbek-UT, *Proceedings of RESOURCEFUL-2025*
+  (https://aclanthology.org/2025.resourceful-1.1/).
+- **Faqat gap MATNI olingan** (500 dan 24 neytral, sodda gap tanlangan); UD ning
+  POS/bog'lanish annotatsiyasi import qilinmagan — tokenlar faqat bizning grounded
+  lemma jadvalimizga bog'langan. Apostrof `'` ga normallashtirilgan.
 
 ## Ishonchlilik kafolati (avtomatik tekshiruv)
 
