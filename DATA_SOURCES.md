@@ -40,7 +40,14 @@ ma'lumot ishonchliligi va nashr (GitHub) uchun huquqiy tozalik.
 | matn | matn | Mualliflar ijodi (original) |
 | token | shakl, lemma_id, matn_id | Mualliflar (original gaplardan) |
 | katta_korpus | shakl | Real so'zlar; hajm/chastota sintetik (Zipf, seed=42) |
+| talaba, fan, baho | barchasi | **Mualliflar to'qigan ILLYUSTRATIV** biznes sxemasi (1–2-bob ER misoli) — real shaxs EMAS, PII yo'q |
 | manba | — | Provenance metama'lumoti |
+
+**talaba/fan/baho haqida.** Bu uch jadval — klassik "Talaba–Fan–Baho" ER
+misoli (M:N bog'lanish, `baho` — bog'lanish atributi) real, ishga tushiriladigan
+bo'lishi uchun qo'shildi. Ma'lumot butunlay **to'qima/illyustrativ**: ismlar,
+shaharlar, baholar hech bir real shaxsga tegishli emas va hech qanday shaxsiy
+ma'lumot (PII) o'z ichiga olmaydi. Faqat SQL SELECT/JOIN/agregat demolari uchun.
 
 ## Ishonchlilik kafolati (avtomatik tekshiruv)
 
