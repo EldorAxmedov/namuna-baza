@@ -1,20 +1,26 @@
-# Namunaviy o'quv bazasi — «Ma'lumotlar bazasi va Data mining»
+# Namunaviy o'quv bazasi va darsliklar materiallari
 
-Bu — «Ma'lumotlar bazasi va Data mining» darsligining **namunaviy o'quv
-bazasi**. Darslikdagi barcha SQL va Python misollari aynan shu baza ustida
-ishlaydi. Baza kompyuter lingvistikasi yo'nalishiga moslangan: unda kichik
-o'zbek tili lug'ati (lemma), misol matnlar, so'z shakllari (token) va katta
-o'quv korpusi bor.
+Bu sahifada kompyuter lingvistikasi magistrantlari uchun tayyorlangan
+darsliklarning ochiq materiallari joylashgan. Har bir darslikning o'z papkasi
+bor, namunaviy o'quv bazasi esa barcha darsliklar uchun umumiy.
 
-## Tez boshlash (3 qadam)
+| Darslik | Papka | Mazmuni |
+|---|---|---|
+| «Ma'lumotlar bazasi va Data mining» | [`malumotlar-bazasi/`](malumotlar-bazasi/) | Baza bilan ishlash dasturlari va yo'riqnoma |
+| «Generativ algoritmlar» | [`generativ-algoritmlar/`](generativ-algoritmlar/) | Amaliy mashg'ulotlarning Google Colab fayllari |
 
-1. **Yuklab oling:** yuqoridagi yashil **Code → Download ZIP** tugmasi
-   (yoki to'g'ridan-to'g'ri [`namuna-baza.db`](namuna-baza.db) faylini oching
-   va *Download raw file* tugmasini bosing).
-2. **Dastur o'rnating:** [DB Browser for SQLite](https://sqlitebrowser.org/dl/)
-   — bepul, Windows/Mac/Linux uchun.
-3. **Oching:** DB Browser → *Open Database* → `namuna-baza.db` → *Execute SQL*
-   oynasida darslikdagi istalgan so'rovni sinang, masalan:
+Bazada kichik o'zbek tili lug'ati (lemma), misol matnlar, so'z shakllari
+(token) va katta o'quv korpusi bor.
+
+## Tez boshlash
+
+1. **Bazani yuklab olish.** [`namuna-baza.db`](namuna-baza.db) fayli ochiladi va
+   *Download raw file* tugmasi bosiladi. Butun to'plamni yuklash uchun yashil
+   **Code → Download ZIP** tugmasidan foydalaniladi.
+2. **Dastur o'rnatish.** [DB Browser for SQLite](https://sqlitebrowser.org/dl/)
+   bepul tarqatiladi va Windows, macOS hamda Linux tizimlarida ishlaydi.
+3. **Bazani ochish.** DB Browser dasturida *Open Database* buyrug'i bilan
+   `namuna-baza.db` tanlanadi va *Execute SQL* oynasida so'rov bajariladi:
 
 ```sql
 SELECT soz, turkum FROM lemma LIMIT 5;
@@ -24,45 +30,21 @@ SELECT soz, turkum FROM lemma LIMIT 5;
 
 | Jadval | Mazmuni | Qatorlar |
 |---|---|---|
-| `kitob` | Izohli lug'at jildlari | 20 |
-| `lemma` | Bosh so'zlar (so'z, turkum, bo'g'in soni) | 84 |
-| `matn` | Misol gaplar | 8 |
-| `token` | Gaplardagi so'z shakllari (lemmaga bog'langan) | 33 |
-| `manba` | Ma'lumot manbalari (provenance) | 5 |
-| `katta_korpus` | Katta o'quv korpusi — indeks/tezlik mashqlari uchun | 50 000 |
+| `kitob` | Izohli lug'at jildlari | 26 |
+| `lemma` | Bosh so'zlar (so'z, turkum, bo'g'in soni) | 224 |
+| `matn` | Misol gaplar | 32 |
+| `token` | Gaplardagi so'z shakllari (lemmaga bog'langan) | 188 |
+| `manba` | Ma'lumot manbalari | 7 |
+| `katta_korpus` | Katta o'quv korpusi, indeks va tezlik mashqlari uchun | 50 000 |
+| `talaba` | Talabalar (o'quv misoli) | 8 |
+| `fan` | Fanlar (o'quv misoli) | 5 |
+| `baho` | Talabalarning fanlardan baholari (o'quv misoli) | 19 |
 
-Batafsil: har ma'lumotning kelib chiqishi va litsenziyasi —
-[`DATA_SOURCES.md`](DATA_SOURCES.md).
-
-## Qaysi dastur bilan ishlash?
-
-| Bosqich | Dastur | Izoh |
-|---|---|---|
-| SQL boblari (SELECT, JOIN, indeks, tranzaksiya...) | **DB Browser for SQLite** | Grafik oyna, o'rnatish oson |
-| Data mining boblari (Python misollari) | **Python 3** | `sqlite3` moduli Python ichida tayyor — qo'shimcha hech narsa kerak emas |
-| Muqobil (ixtiyoriy) | VS Code + SQLite kengaytmasi | Ikkalasini bir joyda qiladi |
-
-Python'dan ulanish namunasi:
-
-```python
-import sqlite3
-
-baza = sqlite3.connect("namuna-baza.db")
-for qator in baza.execute("SELECT soz, turkum FROM lemma LIMIT 5"):
-    print(qator)
-```
-
-## Muhim eslatmalar
-
-- **Bemalol tajriba qiling!** Bu sizning shaxsiy nusxangiz — INSERT, UPDATE,
-  DELETE qilsangiz ham hech kimga ta'sir qilmaydi. Buzilsa, shu sahifadan
-  qaytadan yuklab olasiz.
-- O'zgartirish mashqlarini (darslikdagi 6, 8, 9-mavzular) ham to'g'ridan-to'g'ri
-  shu nusxada bajarishingiz mumkin.
-- `csv/` papkasida xuddi shu jadvallar CSV formatida — Excel'da ochish yoki
-  Python/pandas'ga yuklash uchun.
+`csv/` papkasida shu jadvallar CSV formatida berilgan, ularni Excel yoki pandas
+yordamida ochish mumkin. Har bir ma'lumotning kelib chiqishi
+[`DATA_SOURCES.md`](DATA_SOURCES.md) faylida ko'rsatilgan.
 
 ## Litsenziya
 
-Ma'lumotlar **CC BY-SA 4.0** litsenziyasi ostida ([`LICENSE`](LICENSE)).
+Ma'lumotlar **CC BY-SA 4.0** litsenziyasi ostida tarqatiladi ([`LICENSE`](LICENSE)).
 Manba ko'rsatilgan holda erkin foydalanish, o'zgartirish va tarqatish mumkin.
