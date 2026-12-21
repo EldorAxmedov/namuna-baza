@@ -6,6 +6,11 @@ Fayl nomi mavzu raqamiga mos keladi.
 | Mavzu | Colab fayli |
 |---|---|
 | 1. Generativ algoritmlarga kirish | [Colabda ochish](https://colab.research.google.com/github/EldorAxmedov/namuna-baza/blob/main/generativ-algoritmlar/01.ipynb) |
+| 2. Ehtimollik modellari va generativ modellar asoslari | [Colabda ochish](https://colab.research.google.com/github/EldorAxmedov/namuna-baza/blob/main/generativ-algoritmlar/02.ipynb) |
+
+`maqollar.csv` faylida 4031 ta o'zbek maqoli bor. U UzbekProverbs-8.5K to'plamidan
+([ruhilloalaev/proverb_Uzbek](https://huggingface.co/datasets/ruhilloalaev/proverb_Uzbek), CC BY 4.0) saralab
+olingan. Batafsil: [DATA_SOURCES.md](../DATA_SOURCES.md).
 
 Keyingi mavzularning fayllari tayyor bo'lishi bilan qo'shib boriladi.
 

@@ -63,6 +63,19 @@ Universal Dependencies loyihasining o'zbek treebankidan olingan:
   POS/bog'lanish annotatsiyasi import qilinmagan — tokenlar faqat bizning grounded
   lemma jadvalimizga bog'langan. Apostrof `'` ga normallashtirilgan.
 
+## `maqollar.csv` (o'zbek maqollari)
+
+- **Manba:** UzbekProverbs-8.5K, Hugging Face, `ruhilloalaev/proverb_Uzbek` —
+  https://huggingface.co/datasets/ruhilloalaev/proverb_Uzbek
+- **Litsenziya:** Creative Commons Attribution 4.0 (CC BY 4.0), to'plam egasi ko'rsatgan.
+- **Versiya:** `6a4d38ded2d0b0605e59a248fa5ffbd3130331b9` (2026-03-19), asl faylning SHA-256
+  yig'indisi `09f90edb075dc6c02c5ac9bf30f9d832c5d44e570fcdc370ff459dced584b1e6`. Manba keyin
+  o'zgarsa ham, darslikdagi natijalar shu nusxada takrorlanadi.
+- **O'zgartirishlar:** 8514 yozuvdan 4031 tasi qoldirilgan: ta'limiy mavzudagi 36 guruh, 3–12
+  so'zli maqollar, takrorsiz, nojo'ya va kamsituvchi so'zlarsiz. Tutuq belgisi bir xillashtirilgan,
+  qo'shtirnoqlar olib tashlangan. Ma'no izohlari olinmagan.
+- **Ustunlar:** `manba_id` (asl to'plamdagi raqam), `guruh`, `maqol`.
+
 ## Ishonchlilik kafolati (avtomatik tekshiruv)
 
 `build_db.py` har bir bosh so'zning real izohli lug'at bazasida (33 690 noyob
