@@ -12,8 +12,9 @@ Fayl nomi mavzu raqamiga mos keladi.
 ([ruhilloalaev/proverb_Uzbek](https://huggingface.co/datasets/ruhilloalaev/proverb_Uzbek), CC BY 4.0) saralab
 olingan. Batafsil: [DATA_SOURCES.md](../DATA_SOURCES.md).
 
-`harf_modeli.py` 1-mavzu mashg'ulotidagi tayyor harf modeli. Colab fayli uni
-birinchi kod katagida avtomatik yuklab oladi, ichini o'qish ixtiyoriy.
+`harf_modeli.py` (1-mavzu) va `uzunlik_modeli.py` (2-mavzu) mashg'ulotlardagi tayyor
+modullar. Colab fayli ularni birinchi kod katagida avtomatik yuklab oladi, ichini
+o'qish ixtiyoriy.
 
 Keyingi mavzularning fayllari tayyor bo'lishi bilan qo'shib boriladi.
 
