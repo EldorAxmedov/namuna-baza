@@ -7,13 +7,14 @@ Fayl nomi mavzu raqamiga mos keladi.
 |---|---|
 | 1. Generativ algoritmlarga kirish | [Colabda ochish](https://colab.research.google.com/github/EldorAxmedov/namuna-baza/blob/main/generativ-algoritmlar/01.ipynb) |
 | 2. Ehtimollik modellari va generativ modellar asoslari | [Colabda ochish](https://colab.research.google.com/github/EldorAxmedov/namuna-baza/blob/main/generativ-algoritmlar/02.ipynb) |
+| 3. Neyron tarmoqlar va Deep Learning asoslari | [Colabda ochish](https://colab.research.google.com/github/EldorAxmedov/namuna-baza/blob/main/generativ-algoritmlar/03.ipynb) |
 
 `maqollar.csv` faylida 4031 ta o'zbek maqoli bor. U UzbekProverbs-8.5K to'plamidan
 ([ruhilloalaev/proverb_Uzbek](https://huggingface.co/datasets/ruhilloalaev/proverb_Uzbek), CC BY 4.0) saralab
 olingan. Batafsil: [DATA_SOURCES.md](../DATA_SOURCES.md).
 
-`harf_modeli.py` (1-mavzu) va `uzunlik_modeli.py` (2-mavzu) mashg'ulotlardagi tayyor
-modullar. Colab fayli ularni birinchi kod katagida avtomatik yuklab oladi, ichini
+`harf_modeli.py` (1-mavzu), `uzunlik_modeli.py` (2-mavzu) va `neyron_modeli.py` (3-mavzu,
+PyTorch) mashg'ulotlardagi tayyor modullar. Colab fayli ularni birinchi kod katagida avtomatik yuklab oladi, ichini
 o'qish ixtiyoriy.
 
 Keyingi mavzularning fayllari tayyor bo'lishi bilan qo'shib boriladi.
